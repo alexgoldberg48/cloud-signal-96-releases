@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cloud Signal ’96 — Flight simulator for Mac</title>
+  <meta name="description" content="Fly 29 aircraft over Israel. Practice landings, plan routes, and take on a new challenge each day. Download Cloud Signal ’96 for Apple silicon.">
+  <link rel="icon" href="icon.png">
+  <link rel="stylesheet" href="site.css">
+  <script defer src="site.js"></script>
+</head>
+<body>
+<header>
+  <a class="brand" href="./"><img width="42" height="42" src="icon.png" alt="">Cloud Signal ’96</a>
+  <nav aria-label="Main"><a href="#fly">Features</a><a href="#install">Install</a><a href="#help">Support</a><a href="#release">Release</a></nav>
+</header>
+<main>
+  <section class="hero">
+    <div>
+      <p class="label"><span class="light"></span> Flight simulator for Mac</p>
+      <h1>Fly over Israel.<br><em>Stick the landing.</em></h1>
+      <p class="lead">Take the controls of 29 aircraft, from the Cessna 172 to the Boeing 747. Explore at your own pace or try today’s landing challenge.</p>
+      <a class="cta" href="https://github.com/alexgoldberg48/cloud-signal-96-releases/releases/download/v1.0.10/Cloud-Signal-96-1.0-build-10-Apple-Silicon.dmg" download>Download for Mac <span aria-hidden="true">↓</span></a>
+      <p class="small">Free · Apple silicon · macOS 12 or later · 99.6 MB</p>
+    </div>
+    <figure aria-label="Aircraft preview">
+      <div class="strip label">In-game views <span id="count">01 / 03</span></div>
+      <img id="aircraft" src="skyhawk.png" alt="Cessna 172P above a city and farmland" width="1280" height="720">
+      <figcaption>
+        <div aria-live="polite"><strong id="model">Cessna 172P Skyhawk</strong><span id="type">Light single</span></div>
+        <div id="controls" hidden><button aria-label="Previous aircraft">←</button><button aria-label="Next aircraft">→</button></div>
+      </figcaption>
+    </figure>
+  </section>
+  <section id="fly">
+    <p class="label">Flight modes</p>
+    <h2>Choose your flight</h2>
+    <div class="modes">
+      <article><h3>Training</h3><p>Start on final approach at Ramon. Follow the instructor to touchdown, then stop on the runway. Ten lessons cover the basics.</p></article>
+      <article><h3>Free flight</h3><p>Pick an aircraft and explore the coast. For a planned route, choose <b>Fly → From → To</b> and select two airports.</p></article>
+      <article><h3>Daily Challenge</h3><p>Fly the same mission as other pilots. Earn up to 1,000 points, collect medals and send a friend your score code.</p></article>
+    </div>
+  </section>
+  <section id="install" class="row">
+    <div><p class="label">First flight</p><h2>Install on your Mac</h2></div>
+    <ol>
+      <li>Download the disk image and open the <b>.dmg</b> file.</li>
+      <li>Drag <b>Cloud Signal ’96</b> to <b>Applications</b>. Eject the disk image.</li>
+      <li>Open the game from Applications. Choose <b>Training → Practice Landing</b> for a guided approach.</li>
+    </ol>
+  </section>
+  <section class="row" id="help">
+    <div><p class="label">Pilot support</p><h2>Questions?</h2><a href="mailto:shvedbook@gmail.com">shvedbook@gmail.com</a></div>
+    <div>
+      <details><summary>Will it run on my Mac?</summary><p>Open Apple menu → About This Mac. Check for an Apple M-series chip and macOS 12 or later. This download requires Apple silicon.</p></details>
+      <details><summary>How do I share my score?</summary><p>Choose Share result after a successful stop. Send the copied code to a friend. Before midnight UTC, they can choose Daily Challenge → Race a friend. Type or paste the code and press Enter.</p><p>This download saves personal records on your Mac. Other players see the scores you share with them. The DMG version has no public leaderboard.</p></details>
+      <details><summary>How do I earn a medal?</summary><p>Stay on the runway and stop without damage. Aim for 500 points for bronze, 700 for silver, 850 for gold or 950 for diamond. Retry as often as you like.</p></details>
+      <details><summary>What if macOS cannot verify the app?</summary><p>Download the disk image again. Compare its SHA-256 checksum with the value below. If the warning persists, contact support before you install.</p></details>
+    </div>
+  </section>
+  <section class="row" id="release">
+    <div><p class="label">Mac release</p><h2>Version 1.0<br>Build 10</h2></div>
+    <div>
+      <p>Daily Challenge adds 12 mission types, a medal calendar, streak rewards and shareable score cards. The mission changes at midnight UTC.</p>
+      <p class="small">Signed with Developer ID and notarized by Apple.</p>
+      <details><summary>SHA-256 checksum</summary><code>b63c65b76dcc1c2cce594cdd0316a686ae4ce80279c9f56e78751c1ed6a389c4</code></details>
+      <a class="cta" href="https://github.com/alexgoldberg48/cloud-signal-96-releases/releases/download/v1.0.10/Cloud-Signal-96-1.0-build-10-Apple-Silicon.dmg" download>Download for Mac <span aria-hidden="true">↓</span></a>
+    </div>
+  </section>
+</main>
+<footer><a href="https://github.com/alexgoldberg48/cloud-signal-96-releases/releases">GitHub Releases ↗</a><a href="#">Back to top ↑</a></footer>
+</body>
+</html>
